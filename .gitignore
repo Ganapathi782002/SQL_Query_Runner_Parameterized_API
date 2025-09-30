@@ -1,0 +1,6 @@
+__pycache__/
+password.txt
+ca.pem
+
+# Utility / Debug scripts
+test_connection.py
